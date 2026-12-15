@@ -22,6 +22,7 @@ find_package(sensor_msgs REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "action/Pointing.action"
   "action/Calibrate.action"
+  "action/ScaleSkeleton.action"
   "msg/ArucoMarker.msg"
   "msg/ArucoMarkerArray.msg"
   "msg/Keypoint.msg"
