@@ -1,0 +1,13 @@
+# Request: follow (and optionally restart) the body scaling estimation of one skeleton
+uint8 skeleton_id
+bool restart                # true: reset this skeleton's estimation first
+---
+# Result: the estimated dimensions (meters)
+string[] keys
+float64[] values
+---
+# Feedback: per dimension, its median so far (NaN: no sample) and its sample count
+string[] keys
+float64[] values
+uint32[] samples
+uint32 required             # samples needed per dimension (scale_min_samples_for_output)
