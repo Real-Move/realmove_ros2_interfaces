@@ -1,2 +1,2 @@
-uint16 id
+uint8 skeleton_id
 string name

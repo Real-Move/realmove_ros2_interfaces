@@ -1,5 +1,5 @@
-std_msgs/UInt8 id
-std_msgs/UInt32 num_steps
+uint8 skeleton_id
+uint32 num_steps
 float32 l_contact_last
 float32 l_contact_mean
 float32 r_contact_last

@@ -1,4 +1,4 @@
-uint16 skeleton_id
+uint8 skeleton_id
 string action
 uint16 repetition_number
 builtin_interfaces/Time start
