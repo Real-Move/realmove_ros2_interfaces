@@ -31,6 +31,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/ObjectArray.msg"
   "msg/SkeletonDescriptionArray.msg"
   "msg/SkeletonJointStateArray.msg"
+  "msg/SkeletonScalingStatus.msg"
+  "msg/SkeletonScalingStatusArray.msg"
   "msg/Action.msg"
   "msg/ActionArray.msg"
   "msg/ActionAnalysis.msg"
